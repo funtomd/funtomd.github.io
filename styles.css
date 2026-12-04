@@ -301,7 +301,7 @@ a.tag:hover { color: var(--lilac); border-color: rgba(167, 139, 250, .4); }
 .steps {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 1px;
   background: var(--line);
   border: 1px solid var(--line);
@@ -420,7 +420,18 @@ a.tag:hover { color: var(--lilac); border-color: rgba(167, 139, 250, .4); }
 @media (max-width: 980px) {
   .projects { grid-template-columns: 1fr 1fr; }
   .card.wide { grid-column: 1 / -1; }
-  .steps { grid-template-columns: 1fr 1fr; }
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+  }
+  .steps li {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
   .about { grid-template-columns: 1fr; gap: 36px; }
   .contact { flex-direction: column; align-items: flex-start; gap: 30px; }
   .contact-links { align-items: flex-start; }

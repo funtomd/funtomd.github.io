@@ -97,27 +97,32 @@
       <span class="num">02</span>
       <h2>How I work</h2>
     </div>
-    <p class="section-lead">I write the task and the acceptance criteria. Agents do the routine, I read the diffs and decide what ships. No agent approves its own work.</p>
+    <p class="section-lead">I work spec-first (SDD). A spec comes before code: goal, contracts, acceptance criteria, and what is out of scope. A separate reviewer gates it before the first line of code. The spec is cut into tasks and waves; a task is a slice of one spec, not a separate wish. Agents do the routine in separate worktrees, I read the diffs, and merge only after the gate.</p>
     <ol class="steps">
       <li>
         <span class="step-num">01</span>
-        <h3>Task and criteria</h3>
-        <p>What to build, how to check it, when it counts as done.</p>
+        <h3>Spec</h3>
+        <p>Goal, contracts, acceptance criteria, boundaries. One spec for one thing.</p>
       </li>
       <li>
         <span class="step-num">02</span>
-        <h3>Agents do the routine</h3>
-        <p>A worktree per task, my own harness around Orca, one agent at a time.</p>
+        <h3>Spec gate</h3>
+        <p>A separate reviewer checks the spec before the first line of code. Not me.</p>
       </li>
       <li>
         <span class="step-num">03</span>
-        <h3>I read the diffs</h3>
-        <p>Architecture, contracts and money stay with me.</p>
+        <h3>Tasks and waves</h3>
+        <p>The spec is cut into tasks and waves. A task is a slice of one spec, not a separate wish.</p>
       </li>
       <li>
         <span class="step-num">04</span>
-        <h3>Gate, then merge</h3>
-        <p>Review before the merge, cost per task, no self-approval.</p>
+        <h3>Agents and diffs</h3>
+        <p>Agents do the routine in separate Orca worktrees. I read the diffs.</p>
+      </li>
+      <li>
+        <span class="step-num">05</span>
+        <h3>Gate and merge</h3>
+        <p>The diff is checked against the spec; merge in order, no self-approval.</p>
       </li>
     </ol>
   </section>
